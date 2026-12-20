@@ -9,3 +9,8 @@
 ## 2026-12-15
 
 -Diagnóstico SQL: 0/10 sem ajuda (ex. 2 parcial). Lacunas: agregação condicional, CASE, CTE, funções de janela.
+
+## 2026-12-20 (dom) · 1 h 30
+- Diagnóstico pandas: 1,5/10 (ex. 1 certo, ex. 3 a meio; ex. 2 com erros; 4 a 10 não sei)
+- Aprendi: filtrar antes de agrupar; criar coluna verdadeiro/falso e somar; .str[0] para listas
+- Decisão: Fase 1 com 12 semanas, a começar por agregação em SQL e pandas em paralelo
