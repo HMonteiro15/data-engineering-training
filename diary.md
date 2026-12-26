@@ -15,3 +15,7 @@
 - Aprendi: filtrar antes de agrupar; criar coluna verdadeiro/falso e somar; .str[0] para listas
 - Decisão: Fase 1 com 12 semanas, a começar por agregação em SQL e pandas em paralelo
 - Azure for Students ativa (conta ISEP, 91 € até 14/12/2027), orçamento de 10 €/mês com alertas, Azure CLI com login feito
+
+## 2026-12-25
+
+- S1–S3: 3/3 com resultado certo; corrigir >= no HAVING e COUNT com LEFT JOIN.
